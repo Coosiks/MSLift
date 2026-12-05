@@ -88,10 +88,10 @@ export function App() {
               </div>
               <div className="pt-2 sm:pt-0 text-center sm:text-right shrink-0">
                 <span className="text-[11px] text-slate-400 block">
-                  © 2026 <a href="https://github.com/Coosiks" target="_blank" rel="noreferrer" className="text-indigo-400 hover:underline">Coosiks</a>. All Rights Reserved.
+                  © 2026 <a href="https://github.com/Coosiks" target="_blank" rel="noreferrer" className="text-indigo-400 hover:underline">Coosiks</a>. MIT License.
                 </span>
                 <span className="text-[10px] text-slate-400 block mt-0.5">
-                  Proprietary Software
+                  Open Source · Offline-First
                 </span>
               </div>
             </div>

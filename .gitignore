@@ -46,4 +46,5 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 Desktop.ini
-docs/
+docs/*
+!docs/screenshots/

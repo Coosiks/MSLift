@@ -6,6 +6,7 @@ const config: CapacitorConfig = {
   webDir: 'dist',
   server: {
     androidScheme: 'https',
+    iosScheme: 'mslift',
     cleartext: true
   },
   plugins: {
@@ -13,6 +14,9 @@ const config: CapacitorConfig = {
       smallIcon: 'ic_launcher',
       iconColor: '#6366f1'
     }
+  },
+  ios: {
+    contentInset: 'always'
   }
 };
 
