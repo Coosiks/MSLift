@@ -181,7 +181,7 @@
 MSLift/
 ├── src/                          # Исходный код бэкенда (Spring Boot)
 │   ├── main/
-│   │   ├── java/com/coociks/mslift/
+│   │   ├── java/com/coosiks/mslift/
 │   │   │   ├── config/           # CORS, Web MVC, Beans, Security
 │   │   │   ├── controller/       # REST API контроллеры (@Valid, OpenAPI)
 │   │   │   ├── dto/              # Request / Response DTO с валидацией
@@ -298,6 +298,8 @@ E2E-тесты проверяют ключевые offline-first сценари�
 | **Android** | `.apk` (Standalone) | [**Скачать MSLift-debug.apk**](https://github.com/Coosiks/MSLift/releases/download/v1.0.0-offline/MSLift-debug.apk) | Прямая установка на любые смартфоны Android |
 | **iOS** | `.ipa` (App Package) | [**Скачать MSLift-iOS.ipa**](https://github.com/Coosiks/MSLift/releases/download/v1.0.0-offline/MSLift-iOS.ipa) | Установка на iPhone через AltStore, Sideloadly, TrollStore |
 | **iOS / macOS** | `.xcarchive.zip` | [**Скачать MSLift-iOS.xcarchive.zip**](https://github.com/Coosiks/MSLift/releases/download/v1.0.0-offline/MSLift-iOS.xcarchive.zip) | Открытие в Xcode, подпись сертификатом, публикация в TestFlight |
+
+> **Примечание для iOS:** файл `MSLift-iOS.ipa` собирается в CI без Apple Developer подписи (`unsigned`), поэтому напрямую через App Store / стандартный установщик iOS он не откроется. Устанавливайте его на iPhone через **AltStore**, **Sideloadly** или **TrollStore** (либо подпишите своим сертификатом в Xcode, используя архив `MSLift-iOS.xcarchive.zip`).
 
 ###  Облачная автоматическая сборка (GitHub Actions CI/CD)
 Благодаря настроенным workflow-скриптам в `.github/workflows/`, для сборки мобильных клиентов **не требуется локально устанавливать Android Studio или владеть компьютером Mac**:

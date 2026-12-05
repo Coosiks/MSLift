@@ -90,4 +90,4 @@ jobs:
           gh release upload v1.0.0-offline final-ios/MSLift-iOS.ipa final-ios/MSLift-iOS.xcarchive.zip --clobber || \
           gh release create v1.0.0-offline final-ios/MSLift-iOS.ipa final-ios/MSLift-iOS.xcarchive.zip \
             --title "MSLift Mobile v1.0.0 (Offline Gym App: Android & iOS)" \
-            --notes "Полнофункциональное мобильное приложение MSLift для тренировок в зале оффлайн. Доступны нативный Android APK и iOS IPA." || true
+            --notes "Полнофункциональное мобильное приложение MSLift для тренировок в зале оффлайн. Доступны нативный Android APK и iOS IPA."

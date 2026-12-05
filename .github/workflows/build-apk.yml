@@ -111,5 +111,5 @@ jobs:
           gh release upload v1.0.0-offline final-apk/MSLift-debug.apk --clobber || \
           gh release create v1.0.0-offline final-apk/MSLift-debug.apk \
             --title "MSLift Mobile v1.0.0 (Offline Gym App: Android & iOS)" \
-            --notes "Полнофункциональное мобильное приложение MSLift для тренировок в зале оффлайн. Доступны нативный Android APK и iOS IPA." || true
+            --notes "Полнофункциональное мобильное приложение MSLift для тренировок в зале оффлайн. Доступны нативный Android APK и iOS IPA."
 
